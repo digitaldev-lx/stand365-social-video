@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+_engine/beds/
+# saidas geradas (refazem-se com xmas.py / tokyo.py + render.sh)
+natal-2026/d*/
+tokyo-drift/
+# fotos de anuncios e media pesada
+natal-2026/_dados/*/
+natal-2026/_dados/*.jpg
+natal-2026/_folhas/
+*.mp4
+*.wav
+*.mp3
